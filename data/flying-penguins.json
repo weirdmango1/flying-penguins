@@ -1,0 +1,114 @@
+﻿{
+    "team":  {
+                 "name":  "Flying Penguins",
+                 "number":  29382,
+                 "location":  "Astana, Kazakhstan",
+                 "status":  "Active",
+                 "rookieSeason":  "Off-season 2025",
+                 "schoolAffiliation":  "International STEPPE School of Astana by NIS",
+                 "manifesto":  "Flying Penguins is a manifesto that engineering has no borders. If we can make penguins fly, then nothing is impossible for this team.",
+                 "missions":  [
+                                  {
+                                      "title":  "Industry Integration",
+                                      "text":  "Building a direct bridge between youth projects and the professional worlds of IT and venture business, preparing a new generation of technical leaders."
+                                  },
+                                  {
+                                      "title":  "Access For Every Builder",
+                                      "text":  "Breaking educational barriers by sharing knowledge and resources with students who need them, making robotics accessible to every child."
+                                  },
+                                  {
+                                      "title":  "Knowledge Continuity",
+                                      "text":  "Creating an open educational environment that preserves the team\u0027s experience and scales it for future generations."
+                                  }
+                              ]
+             },
+    "achievements":  [
+                         {
+                             "event":  "Batys FIRST Qualifier (2025)",
+                             "award":  "Connect Award"
+                         },
+                         {
+                             "event":  "Astana FIRST Qualifier (2025)",
+                             "award":  "2nd Place Connect Award"
+                         },
+                         {
+                             "event":  "Kazakhstan Central Asia Championship (2026, Kerei Divi Bilim Shyny Division)",
+                             "award":  "Think Award"
+                         },
+                         {
+                             "event":  "Istanbul Premier Event (2026)",
+                             "award":  "Participant"
+                         },
+                         {
+                             "event":  "Regional Stage (April, 2026)",
+                             "award":  "Participant"
+                         }
+                     ],
+    "teamMembers":  [
+                        {
+                            "name":  "Karim Aubakirov",
+                            "role":  "Head Engineer"
+                        },
+                        {
+                            "name":  "Syrym Aubakirov",
+                            "role":  "Coder"
+                        },
+                        {
+                            "name":  "Dameli Zhukenova",
+                            "role":  "Outreach"
+                        },
+                        {
+                            "name":  "Zhaniya Sabitkyzy",
+                            "role":  "Outreach"
+                        },
+                        {
+                            "name":  "Bakhyt Zhakanov",
+                            "role":  "Coder"
+                        },
+                        {
+                            "name":  "Michael Hu Haoxiang",
+                            "role":  "CAD"
+                        },
+                        {
+                            "name":  "Merey Nurlan",
+                            "role":  "SMM"
+                        }
+                    ],
+    "quotesAndSlogans":  {
+                             "disneyQuote":  "We keep moving forward, opening new doors, and doing new things, because we\u0027re curious... leading us down new paths.",
+                             "slogans":  [
+                                             "aspire to inspire",
+                                             "built by the ambitious"
+                                         ]
+                         },
+    "robot":  {
+                  "statistics":  {
+                                     "metrics":  [
+                                                     {
+                                                         "type":  "Total OPR",
+                                                         "context":  "All scoring phases",
+                                                         "value":  57.58,
+                                                         "rankAndPercentile":  "1909th / 77.08%"
+                                                     },
+                                                     {
+                                                         "type":  "Autonomous OPR",
+                                                         "context":  "Opening program",
+                                                         "value":  16.06,
+                                                         "rankAndPercentile":  "2058th / 75.29%"
+                                                     },
+                                                     {
+                                                         "type":  "TeleOp OPR",
+                                                         "context":  "Driver control",
+                                                         "value":  47.76,
+                                                         "rankAndPercentile":  "1580th / 81.03%"
+                                                     },
+                                                     {
+                                                         "type":  "Endgame OPR",
+                                                         "context":  "Closing actions",
+                                                         "value":  8.43,
+                                                         "rankAndPercentile":  "2698th / 67.60%"
+                                                     }
+                                                 ]
+                                 }
+              }
+}
